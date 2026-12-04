@@ -1,0 +1,22 @@
+/* Right-Angled Star Triangle
+Problem statement
+
+Write a C program that reads an integer N and prints a right-angled triangle using stars (*).
+
+The first row must contain one star. Each subsequent row must contain one more star than the previous row. The last row must contain N stars.
+
+Sample input
+
+5
+
+Sample output
+
+*
+**
+***
+****
+*****
+*/
+
+#include <stdio.h>
+int main(void){int n;if(scanf("%d",&n)!=1)return 0;for(int i=1;i<=n;i++){for(int j=0;j<i;j++)putchar('*');putchar('\n');}return 0;}
